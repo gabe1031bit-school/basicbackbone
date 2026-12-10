@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> BasicBackbone </title>
+        <style>
+            @font-face {
+                font-family: 'codeFont';
+                src: url('https://f005.backblazeb2.com/file/projectFiles-1031/Menlo-Regular.ttf') format('truetype');
+                font-weight: normal;
+                font-style: normal;
+                font-display: swap;
+            }
+            
+            body {
+                background-color: lightblue;
+                font-family: 'codeFont', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            }
+
+            footer {
+                background-color: rgb(68, 185, 225);
+                font-family: 'Times New Roman', Times, serif;
+            }
+
+            .tipBox {
+                background-color: lightyellow;
+                border-radius: 20px;
+                color: black;
+                font-family: 'codeFont','Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            }
+
+            .codeBox {
+                background-color: black;
+                color: white; /* preset color white, change colors for different elements. */
+                border-radius: 20px;
+                font-family: 'codeFont', 'Times New Roman', serif;
+            }
+        </style>
+
+        <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const doctypeText = document.getElementById("dch")
+            const hbf = document.getElementById("head&body&footer")
+            const tags = document.getElementById("tags")
+            const beginBB = document.getElementById("beginHTMLBB")
+            const titleElement = document.getElementById("titleElement")
+            const letstalkhead = document.getElementById("letstalkhead")
+
+            const headbodyfooterpl = "<head> <!--content goes here--> </head> <body> <!--content goes here--> <footer> <!--content goes here--> </footer> </body> "
+            const element = "<TAG> </TAG>"
+            const BB = "<!DOCTYPE html> <head> </head> <body> </body> <footer> </footer>"
+
+            doctypeText.textContent = "<!DOCTYPE html>"
+            hbf.textContent = "<!DOCTYPE html> " + headbodyfooterpl 
+            tags.textContent = "For example, " + "<TAG> </TAG>"
+            beginBB.textContent = "<!DOCTYPE html> " + headbodyfooterpl
+            titleElement.textContent = "<title> </title>"
+            letstalkhead.textContent = "<!DOCTYPE html> <head> <title>wow a website!</title> </head> <body> <!--content goes here--> <footer> <!--content goes here--> </footer> </body> "
+            // to add code to answer
+
+        });
+        </script>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Just the basics. Just the basics... in learning how to code in HTML, and format Markdowns (e.g. READMEs)!">
+        <meta name="keywords" content="Tutorial, markdown, html, web development, help">
+        <meta name="author" content="gabe1031bit">
+        <link rel="canonical" href="https://basicbackbone.web.app"> <!-- will change if domain changes!! -->
+
+    </head>
+
+    <body>
+        <h1> This is... BasicBackbone.</h1>
+        <p> Basic Backbone is a single file simple basics tutorial on HTML and Markdown, the two formats you may or WILL need in
+            web development, when creating a simple hobby website, or a README for your Github repository. The possiblities are 
+            <b>ENDLESS</b> on how you persue your <i>web development</i> skills, after this course. Enjoy. <br><br> <i>psps... what do you call a hungry dino? an om-nom-nomnivore! (or a tyrannosaurus chews if they're a noisy eater...)</i>
+        </p>
+        <hr>
+        <h3>HTML, the basics.</h3>
+        <p> The basics. Just what the title says.</p>
+
+        <h4>this is what you should put from the start :)</h4>
+
+        <p> In any HTML document, <b>ALWAYS</b> put <code id="dch"></code> at the very first line! You <b> REALLY need this in your HTML code.
+        </b> <i>ok maybe not that much</i>... BUT STILL.  This piece of code tells you that this document is an HTML file, not an XML, CSS, JS, et cetera.</p>
+
+        <p> Next, put in your basic starting tags, 
+            I like to call them "structure tags". 
+            This is because they act as a structure, 
+            head, body, and footer.</p>
+
+            <code id="head&body&footer">
+            </code>
+
+        <p> <b> You may be wondering... what are these? Why do you add these things? </b> </p>
+
+        <p> That's a good question. Each one of these are <i>tags</i>. We add them, so elements, 
+            like an image, text, or a header, can be seen in our <i>UI</i>, basically the desktop 
+            screen.</p>
+
+        <code id="tags"> For example, </code>
+
+        <p> For almost ALL of the tags, you will need a closing tag to go with it. It's basically the same exact thing,
+            but with a leading / before the tag name.
+        </p>
+
+        <p> So, if you were catching up with me here, your code should look something close to this,</p>
+        <code id="beginHTMLBB">
+        </code>
+
+        <hr>
+
+        <p> Let's talk head. Your head element will have <i>"head"</i> tags in them, like <code id="titleElement"></code>, which changes the title to
+        the string you put in there. Not a title in the UI, but a title in the tab name above the URL bar.</p>
+
+        <p> That's all that's going to be put in your head code for now, due to that being the beginner level of what you can do with head.</p>
+
+        <p> With all of my talking, your code must be remotely similar to my code, and structure must be loosely similar, to continue on.</p>
+        <code id="letstalkhead"></code>
+
+        <hr>
+
+        <p> Let's talk about <b>body</b>.</p>
+
+        <p> Your body is going to be the BIGGEST element that you have in your website, even for later projects, unless you're crazy, or have CSS.
+            Let's start coding.
+        </p>
+
+        <p>First, add an ACTUAL UI title to your website! You can do this by putting the code below, in your body. 
+            Make sure you remove the placeholder that says "content here" or something like that, before typing your code.</p>
+
+            <code id="h1"></code>
+
+            <p> h1 will ALWAYS be your title. no MATTER what, except if you want to be crazy (a lunatic in my mind).</p>
+
+            <p> h stands for header. (e.g. h1, h2, h3). When a header number grows, the text shrinks. <i>(isn't that crazy ;0)</i></p>
+
+            <p> Next, add some paragraphs! Make your website unique, or not. Whatever <b>YOU</b> want your website to be, so let it.
+            You can add these sort of paragraphs using the tag shown below.</p>
+
+            <code id="p"></code> <!--for the p tag-->
+
+            <p> Very nice, this looks like a solid website. One thing. My eyes, and most likly yours, needs a sort of entertainment,
+                or visual stimuli. You can do this with IMAGES!
+            </p>
+
+            <p> First... find an image online. Make sure to get the RAW link. The RAW link that leads STRAIGHT to the image. (e.g. <a href="https://battletown.hackclub.com/assets/design/boss-weekly-ae8b686f.webp">https://battletown.hackclub.com/assets/design/boss-weekly-ae8b686f.webp</a>)
+                 This is a link that you can click on, and it goes directly to it. No jargon. Pretty neat. The code below will show you where to put it.</p>
+
+                <code id="img"></code>
+
+                <p> You can also do this with downloaded images, just get the path in your project's folder and link it in the same
+                    place where you put your image link.
+                </p>
+
+                <p> That's basically your website! Looks nicer now, doesn't it...</p>
+
+                <hr>
+
+                <p> Footer time! This will be a quick and good one!</p>
+
+                <p> SIKE! You don't really need one at this state. But, if you do need to use it, it acts as your body, but at the bottom.
+                    Based on my experiance, the footer tag is ONLY for organization. NOTHING else.
+                </p>
+
+                <hr>
+
+                <h3> Markdown Time!</h3>
+
+                <p> Markdown is one of the easiest things in my LIFE. (compared to breathing)</p>
+                <p> It may be different for others, but I stand with my statement. In Markdown, there's
+                    barely anything to remeber, so you don't need to do much to be a good beginner at Markdown.
+                </p>
+                <br>
+
+                <p> First, there's the heading. No need for a declaration this time. Just start.</p>
+                <code>
+                    # HEADING GOES HERE
+                </code>
+                <p> Yes. All you need is a hashtag.</p>
+                <p> Each additional hashtag is a smaller one. Up to three hastags. Very easy, very simple.</p>
+
+                <p> Next, there's the paragraph.</p>
+                <code>
+                    Just type, no tags.
+                </code>
+
+                <p> Yep. Just type.</p>
+
+                <p> Next, there's the ...</p>
+
+        <footer>
+
+        </footer>
+    </body>
+</html>
