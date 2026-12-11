@@ -14,7 +14,7 @@ Type in this command: `cd basicbackbone` for any operating system.
 Type in this command `npm init -y.` This will create a package.json.
 
 ### 4 Install VITE, if you haven't already...
-Type in this command. npm install -D vite.
+Type in this command. `npm install -D vite`.
 
 ### 5 Configure NPM.
 Use this command `npm pkg set scripts.dev="vite"`.
