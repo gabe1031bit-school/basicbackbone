@@ -44,6 +44,10 @@
             const beginBB = document.getElementById("beginHTMLBB")
             const titleElement = document.getElementById("titleElement")
             const letstalkhead = document.getElementById("letstalkhead")
+            const h1 = document.getElementById("h1")
+            const p = document.getElementById("p")
+            const img = document.getElementById("img")
+
 
             const headbodyfooterpl = "<head> <!--content goes here--> </head> <body> <!--content goes here--> <footer> <!--content goes here--> </footer> </body> "
             const element = "<TAG> </TAG>"
@@ -55,6 +59,9 @@
             beginBB.textContent = "<!DOCTYPE html> " + headbodyfooterpl
             titleElement.textContent = "<title> </title>"
             letstalkhead.textContent = "<!DOCTYPE html> <head> <title>wow a website!</title> </head> <body> <!--content goes here--> <footer> <!--content goes here--> </footer> </body> "
+            h1.textContent = "<h1> hola </h1>"
+            p.textContent = "heyo! this is basicbackbone! the hardest part about this project was the organization needed to move from place to place in the HTML file, due to one of the requirements specifying that it should be single file. the easiest part about this project would probably be the markdown explanation. it would be especially easy because markdown is pretty simple to explain and learn as a beginner."
+            img.textContent = `<img src="">`
             // to add code to answer
 
         });
@@ -187,7 +194,14 @@
 
                 <p> Yep. Just type.</p>
 
-                <p> Next, there's the ...</p>
+                <p> Next, there's the quote block.</p>
+                <code>
+                    > This is the quote block. This looks like i'm using a quote when previewed.
+                </code>
+
+                <p> When you preview, it would look neat.</p>
+
+                <h2> That's It! Thanks for reading.</h2>
 
         <footer>
 
