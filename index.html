@@ -64,6 +64,18 @@
             img.textContent = `<img src="">`
             // to add code to answer
 
+            const localStorageKey = "basicBackbone_scrollPos";
+
+            const savedPosition = localStorage.getItem(localStorageKey);
+            if (savedPosition !== null) {
+                setTimeout(() => {
+                    window.scrollTo({
+                        top: parseInt(savedPosition, 10),
+                        behavior: "smooth"
+                    });
+                }, 100);
+            }
+
         });
         </script>
 
@@ -72,7 +84,7 @@
         <meta name="description" content="Just the basics. Just the basics... in learning how to code in HTML, and format Markdowns (e.g. READMEs)!">
         <meta name="keywords" content="Tutorial, markdown, html, web development, help">
         <meta name="author" content="gabe1031bit">
-        <link rel="canonical" href="https://basicbackbone.web.app"> <!--domain has not changed! yay-->
+        <link rel="canonical" href="https://basicbackbone.web.app"> <!-- will change if domain changes!! -->
 
     </head>
 
